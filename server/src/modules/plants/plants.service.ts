@@ -31,7 +31,7 @@ function mapPlant(row: any, images: any[] = [], variants: any[] = []): Plant & {
     seoDescription: row.seo_description ?? null,
     createdAt: toIso(row.created_at),
     updatedAt: toIso(row.updated_at),
-    category: row.category_slug ? { id: row.category_id, nameSr: row.category_name_sr, slug: row.category_slug, description: null, imageUrl: null, sortOrder: 0, isActive: true, createdAt: toIso(row.created_at), updatedAt: toIso(row.updated_at) } : undefined,
+    category: row.category_slug ? { id: row.category_id, parentId: row.category_parent_id == null ? null : Number(row.category_parent_id), nameSr: row.category_name_sr, slug: row.category_slug, description: null, imageUrl: null, sortOrder: 0, isActive: true, createdAt: toIso(row.created_at), updatedAt: toIso(row.updated_at) } : undefined,
     images: images.map(mapImage),
     variants: variants.map(mapVariant),
     minPriceRsd: row.min_price_rsd == null ? null : Number(row.min_price_rsd),

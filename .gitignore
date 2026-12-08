@@ -46,6 +46,8 @@ client/public/sitemap.xml
 # Local admin notes / secrets
 Za admin panel.txt
 Za admin*.txt
+render-backend.env
+render-*.env
 
 # Keep data dir
 !server/data/.gitkeep
