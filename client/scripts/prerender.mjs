@@ -35,7 +35,7 @@ function findBrowser() {
   for (const p of candidates) {
     if (existsSync(p)) return p;
   }
-  throw new Error('No Brave/Edge executable found for prerendering. Set PUPPETEER_EXECUTABLE_PATH.');
+  return null;
 }
 
 function startServer(apiTarget = 'http://127.0.0.1:4000') {
@@ -80,6 +80,10 @@ function startServer(apiTarget = 'http://127.0.0.1:4000') {
 async function run() {
   if (!existsSync(distDir)) throw new Error('dist/ not found. Run vite build first.');
   const browserPath = findBrowser();
+  if (!browserPath) {
+    console.warn('Prerender skipped: no supported browser found. Set PUPPETEER_EXECUTABLE_PATH to enable prerendering.');
+    return;
+  }
   const server = await startServer();
   const port = server.address().port;
   const base = `http://127.0.0.1:${port}`;
