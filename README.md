@@ -1,132 +1,162 @@
 # Zeleni Horizont
 
-Full-stack platform for **Zeleni Horizont** - a nursery and landscape architecture studio (B2C/B2B). This repository follows the approved `BUILD_PROMPT.md` and `FILE_TREE.md`.
+Full-stack web platform for **Zeleni Horizont** (rasadnik i pejzažna arhitektura) — B2C/B2B catalog, cart/checkout, inquiries, and admin panel.
 
-> Status: **Phase 2 backend foundation** (workspace structure, shared contracts, DB schema/migrations/seed, Express API skeleton, and backend modules for auth, categories, plants, variants, uploads, orders, inquiries, dashboard, and email hooks). Frontend UI and admin pages are not implemented yet.
+## Current state
+
+- **App:** working full-stack app (client + server + shared contracts) with catalog, filters/search/pagination, plant details, cart/checkout, inquiry flow, and admin endpoints/pages.
+- **Database:** dual-dialect Knex setup.
+  - **Production / online DB:** PostgreSQL on **Neon** (project `bold-moon-91616913`, Frankfurt region) — connected via `DB_CLIENT=pg` + `DATABASE_URL` in `.env`.
+  - **Local dev DB:** SQLite (`DB_CLIENT=sqlite3`, `DATABASE_URL=./server/data/dev.sqlite3`).
+- **Migrations/seeds:** SQL migrations in `server/src/db/migrations/` (Postgres + SQLite variants) with a tracked `schema_migrations` table; seed scripts insert the catalog/admin dev data.
+- **Repo safety:** `.env` is ignored; secrets/DB files/uploads are not intended for Git. See “Security / Git hygiene” below.
+
+> Note: real business content still uses `[PLACEHOLDER_*]` / `[POTVRDITI]` markers where facts are not verified. Do not invent business data.
 
 ## Stack
 
-- **Frontend:** React + TypeScript + Tailwind CSS + Vite (scaffolded, UI pending)
-- **Backend:** Node.js + Express + TypeScript
-- **Database:** SQLite for local development, PostgreSQL for production (Knex + SQL migrations)
-- **Shared:** Workspace package for constants, types, and validation rules
+- **Frontend:** React + TypeScript + Tailwind CSS + Vite
+- **Backend:** Node.js/Bun runtime + Express + TypeScript
+- **Database / ORM layer:** Knex + SQL migrations
+  - `pg` for PostgreSQL (Neon)
+  - `sqlite3` for local SQLite
+- **Shared:** workspace package for constants, types, and validation (`@zeleni-horizont/shared`)
+- **Package manager/runtime:** Bun (works in this environment). `npm` workspace scripts also exist in `package.json`, but some root scripts invoke `npm` internally.
 
 ## Prerequisites
 
-- Node.js `>=20` (see `.nvmrc`)
-- npm `>=10`
+- **Bun** (recommended in this repo/environment)
+- Node.js `>=20` (see `.nvmrc`) if you prefer npm/node tooling
 
-## Quick Start
+## Setup
 
 1. **Install dependencies**
    ```bash
-   npm install
+   bun install
    ```
 
-2. **Configure environment**
+2. **Configure environment** (do not commit secrets)
    ```bash
+   # Windows PowerShell
+   Copy-Item .env.example .env
+
+   # macOS/Linux
    cp .env.example .env
    ```
-   Fill in required values. Do not commit `.env`.
+   Fill in values in `.env`. Start from `.env.example` (placeholders only). Never commit real credentials.
 
-3. **Run database migrations**
+3. **Database setup**
+   - **Local SQLite (default):**
+     - `DB_CLIENT=sqlite3`
+     - `DATABASE_URL=./server/data/dev.sqlite3`
+   - **Neon PostgreSQL (production/online):**
+     - `DB_CLIENT=pg`
+     - `DATABASE_URL=<your Neon Postgres connection string>` (set in `.env` or host env vars; keep secret)
+     - Use the SSL settings required by Neon.
+
+4. **Run migrations**
    ```bash
-   npm run db:migrate
+   # from repo root
+   bun run --cwd server db:migrate
    ```
+   (Equivalent: run the server `db:migrate` script in `server/`.)
 
-4. **Seed development data**
+5. **Seed data**
    ```bash
-   npm run db:seed
+   bun run --cwd server db:seed
    ```
-   Seed data is clearly marked as development/sample data and must not be treated as real business content.
+   Seeds the catalog (categories/plants/variants/images) and creates an admin user only when `ADMIN_SEED_*` values are set to non-placeholder values.
 
-5. **Start development servers**
+6. **Start the API (dev)**
    ```bash
-   npm run dev
+   bun run --cwd server dev
    ```
-   - API: `http://localhost:4000`
-   - Client: `http://localhost:5173` (when frontend scaffold is started)
+   API default: `http://localhost:4000` (see `PORT` in `.env`).
 
-## Workspace Scripts
+7. **Start the client (dev)**
+   ```bash
+   bun run --cwd client dev
+   ```
+   Client default: `http://localhost:5173`.
+
+## Useful commands (Bun)
 
 | Command | Description |
 |---|---|
-| `npm run dev` | Run workspace dev scripts (where present) |
-| `npm run dev:server` | Run Express API in development mode |
-| `npm run dev:client` | Run Vite client in development mode |
-| `npm run build` | Build all workspaces |
-| `npm run typecheck` | TypeScript checks across workspaces |
-| `npm run test` | Run workspace tests |
-| `npm run db:migrate` | Apply SQL migrations |
-| `npm run db:rollback` | Roll back latest migration batch |
-| `npm run db:seed` | Seed development/sample data |
-| `npm run check:placeholders` | Scan for unresolved `[PLACEHOLDER_*]` and `[POTVRDITI]` markers |
+| `bun install` | Install workspace dependencies |
+| `bun run --cwd server dev` | Run Express API in watch/dev mode |
+| `bun run --cwd client dev` | Run Vite client |
+| `bun run --cwd server db:migrate` | Apply SQL migrations |
+| `bun run --cwd server db:rollback` | Roll back latest migration batch |
+| `bun run --cwd server db:seed` | Seed catalog/admin data |
+| `bun run --cwd server typecheck` | Typecheck server |
+| `bun run --cwd client typecheck` | Typecheck client |
+| `bun run --cwd client build` | Build client |
 
-## Environment Variables
+> If you have `npm` installed, the root `package.json` scripts (`npm run db:migrate`, etc.) also exist, but this environment is set up to use Bun.
 
-See `.env.example` for the full list. Key variables:
+## Environment variables (see `.env.example`)
 
-- `DB_CLIENT` - `sqlite3` (dev) or `pg` (production)
-- `DATABASE_URL` - SQLite file path or PostgreSQL connection string
-- `JWT_SECRET` - secret for admin auth tokens
-- `ADMIN_SEED_EMAIL`, `ADMIN_SEED_PASSWORD`, `ADMIN_SEED_NAME` - initial admin bootstrap (dev only; rotate before production)
-- `EMAIL_*` - email provider configuration; defaults to console provider in development
-- `UPLOAD_DIR` - local upload directory (`server/uploads` in dev)
+Key variables (names only; values/secrets belong in `.env` or host secret manager):
 
-## Database
+- **App:** `NODE_ENV`, `APP_BASE_URL`, `API_BASE_URL`, `PORT`
+- **Database:** `DB_CLIENT` (`sqlite3` or `pg`), `DATABASE_URL`
+- **Auth/Admin seed:** `JWT_SECRET`, `JWT_EXPIRES_IN`, `ADMIN_SEED_EMAIL`, `ADMIN_SEED_PASSWORD`, `ADMIN_SEED_NAME`
+- **Email:** `EMAIL_PROVIDER`, `EMAIL_FROM`, `EMAIL_TO_NURSERY`, `SMTP_*`
+- **Uploads:** `UPLOAD_DIR`, `UPLOAD_MAX_FILE_SIZE_MB`
+- **Analytics (optional):** `ANALYTICS_PROVIDER`, `ANALYTICS_ID`
 
-### Local development (SQLite)
-- Default `DB_CLIENT=sqlite3`
-- Default `DATABASE_URL=./server/data/dev.sqlite3`
-- Migrations live in `server/src/db/migrations/`
+## Database notes
 
-### Production (PostgreSQL)
-- Set `DB_CLIENT=pg`
-- Set `DATABASE_URL` to a PostgreSQL connection string
-- Use the same SQL migrations; verify compatibility before deployment
+- **Schema source of truth:** SQL migrations in `server/src/db/migrations/` (`001_init`, `002_category_parent`, plus down migrations; separate `.pg.sql` / `.sqlite.sql` files).
+- **Core tables:** `categories`, `plants`, `plant_variants`, `plant_images`, `orders`, `order_items`, `inquiries`, `admin_users`, `schema_migrations`.
+- **Neon (Postgres):** production/online DB. Set `DB_CLIENT=pg` and a Neon `DATABASE_URL` in environment variables.
+- **SQLite:** local development default; DB file is stored locally and ignored by Git.
 
-### Core tables (Phase 1)
-- `categories`, `plants`, `plant_variants`, `plant_images`
-- `orders`, `order_items`
-- `inquiries`
-- `admin_users`
-- `schema_migrations` (migration tracking)
+## API (summary)
 
-## API (Phase 2)
+- `GET /api/health` — health check + DB connectivity
+- `/api/auth` — admin auth
+- `/api/categories` — public list + admin CRUD
+- `/api/plants` — public catalog/detail + admin CRUD
+- `/api/variants` — admin variant management
+- `/api/uploads` — admin uploads; `/uploads/*` static serving in dev
+- `/api/orders` — checkout/orders (transactional stock handling) + admin management
+- `/api/inquiries` — contact/consultation submissions + admin management
+- `/api/dashboard` — admin summary
 
-See `docs/api.md` for the endpoint summary.
+See `docs/api.md` for details.
 
-- `GET /api/health` - health check + DB connectivity
-- `/api/auth` - admin login, current user, logout
-- `/api/categories` - public list + admin CRUD
-- `/api/plants` - public catalog/detail + admin CRUD
-- `/api/variants` - admin variant management
-- `/api/uploads` - admin image upload and plant image records; `/uploads/*` static serving in dev
-- `/api/orders` - guest checkout with transactional stock handling + admin order management/status transitions
-- `/api/inquiries` - public contact/consultation submissions + admin management
-- `/api/dashboard` - admin summary counts, recent activity, stock alerts
+## Security / Git hygiene
 
-## Project Structure
+The following must **not** be committed (already covered by `.gitignore`):
 
-See `FILE_TREE.md` for the full proposed structure and rationale.
+- `.env`, `.env.*` (except `.env.example`)
+- `.neon` (local Neon link/metadata)
+- local DB files: `*.sqlite`, `*.sqlite3`, `*.db` (including `server/data/*.sqlite3`)
+- uploads: `server/uploads/*` (keeps `server/uploads/.gitkeep`)
+- `node_modules/`
+- local admin note: `Za admin panel.txt` (and `Za admin*.txt`)
 
-## Truth Rules / Placeholders
+Also keep real credentials out of docs/chat/commits. Rotate any seed/dev credentials before real production use.
 
-This project must never invent business facts. Missing or unverified data must remain visible as `[PLACEHOLDER_*]` or `[POTVRDITI]`.
+## Deployment (important: GitHub Pages vs full-stack)
 
-Before launch:
-- Run `npm run check:placeholders`
-- Resolve every `[PLACEHOLDER_*]` and `[POTVRDITI]`
-- Replace sample seed content with real, verified data
-- Rotate admin seed credentials
+- **GitHub Pages is static-only.** The repository URL may be served as `https://bockicc.github.io/zeleni-horizont/`, but GitHub Pages **cannot run Express/Node/Bun APIs or connect to Neon at runtime**. Without a dedicated static frontend build/deploy workflow configured for Pages, the Pages URL will typically render repository content (e.g. `README.md`) rather than the app.
+- **Full-stack deployment requires a server host** (Node/Bun-compatible) for the Express API + a PostgreSQL database (Neon) with environment variables configured (`DB_CLIENT=pg`, `DATABASE_URL`, `JWT_SECRET`, etc.). The Vite client should be built (`bun run --cwd client build`) and deployed as static assets (or served by your chosen hosting setup) pointing at the deployed API (`API_BASE_URL` / client `VITE_API_BASE_URL` as configured).
+- See `docs/deployment.md` for deployment notes/checklist.
 
-## Deployment Notes (initial)
+## Project structure
 
-- Frontend: static build/Vite output (public route prerendering to be added in frontend phase)
-- Backend: Node/Express service with PostgreSQL in production
-- Uploads: local `server/uploads` in development; production should use object storage behind the same upload abstraction
-- Add security headers, HTTPS, backups, monitoring, and email provider credentials before launch
+See `FILE_TREE.md` for the full structure. Main areas:
 
-## License / Credits
+- `client/` — React/Vite frontend
+- `server/` — Express API, DB config/migrations/seeds
+- `shared/` — shared types/constants/validation
+- `docs/` — API/deployment/content notes
 
-Footer credit: `[PLACEHOLDER_FOOTER_CREDIT]` (do not invent; omit if not provided).
+## Truth / placeholder policy
+
+- Never invent business facts (prices, contacts, hours, claims, testimonials, stats).
+- Use `[PLACEHOLDER_*]` for missing values and `[POTVRDITI]` for unverified claims.
+- Before launch: resolve placeholders, replace sample/seed content with verified real data, rotate credentials, and verify deployment.
