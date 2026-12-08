@@ -1,0 +1,27 @@
+import fs from 'fs';
+function rep(p,pairs){let s=fs.readFileSync(p,'utf8'),n=0;for(const [a,b] of pairs){if(s.includes(a)){s=s.split(a).join(b);n++}}fs.writeFileSync(p,s);console.log(p,n)}
+rep('client/src/pages/CheckoutPage.tsx',[
+['Zavrsite porudzbinu sadnica.','Završite porudžbinu sadnica.'],
+['> Porudzbina</p>','> Porudžbina</p>'],
+['Zavrsite porudzbinu</h1>','Završite porudžbinu</h1>'],
+['Unesite podatke za isporuku i proverite porudzbinu. Nakon slanja, kontaktiracemo vas sa potvrdom i detaljima o dostavi.','Unesite podatke za isporuku i proverite porudžbinu. Nakon slanja, kontaktiraćemo vas sa potvrdom i detaljima o dostavi.'],
+['Sigurna i jasna porudzbina','Sigurna i jasna porudžbina'],
+['Proverite podatke, izaberite placanje i posaljite porudzbinu. Dostavu potvrdujemo pre slanja.','Proverite podatke, izaberite plaćanje i pošaljite porudžbinu. Dostavu potvrđujemo pre slanja.'],
+['Polja oznacena sa <span className="text-danger">*</span> su obavezna.','Polja označena sa <span className="text-danger">*</span> su obavezna.'],
+['Proverite oznacena polja i pokusajte ponovo.','Proverite označena polja i pokušajte ponovo.'],
+['Podaci potrebni za potvrdu i komunikaciju oko porudzbine.','Podaci potrebni za potvrdu i komunikaciju oko porudžbine.'],
+['Postanski broj','Poštanski broj'],
+['Nacin placanja','Način plaćanja'],
+['Izaberite kako zelite da platite porudzbinu.','Izaberite kako želite da platite porudžbinu.'],
+['Proverite podatke pre slanja porudzbine.','Proverite podatke pre slanja porudžbine.'],
+['Cena dostave se potvrduje pre slanja zbog gabarita i tezine sadnica. Pre slanja cete dobiti potvrdu sa svim detaljima.','Cena dostave se potvrđuje pre slanja zbog gabarita i težine sadnica. Pre slanja ćete dobiti potvrdu sa svim detaljima.'],
+['Doslo je do greske. Pokusajte ponovo.','Došlo je do greške. Pokušajte ponovo.'],
+['Potvrdi porudzbinu','Potvrdi porudžbinu'],
+['Pregled porudzbine','Pregled porudžbine'],
+['Meduzbir','Međuzbir'],
+['Cena dostave se potvrduje pre slanja zbog gabarita i tezine sadnica. Bicete kontaktirani pre realizacije.','Cena dostave se potvrđuje pre slanja zbog gabarita i težine sadnica. Bićete kontaktirani pre realizacije.'],
+['Potrebna vam je pomoc?','Potrebna vam je pomoć?'],
+['Ako imate pitanje pre porudzbine, nas tim vam moze pomoci oko izbora sadnica i isporuke.','Ako imate pitanje pre porudžbine, naš tim vam može pomoći oko izbora sadnica i isporuke.'],
+['Nastavi kupovinu','Nastavi kupovinu'],
+['Idi na katalog','Idi na katalog'],
+]);

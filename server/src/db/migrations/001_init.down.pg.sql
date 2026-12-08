@@ -1,0 +1,8 @@
+DROP TABLE IF EXISTS order_items;
+DROP TABLE IF EXISTS orders;
+DROP TABLE IF EXISTS inquiries;
+DROP TABLE IF EXISTS plant_images;
+DROP TABLE IF EXISTS plant_variants;
+DROP TABLE IF EXISTS plants;
+DROP TABLE IF EXISTS categories;
+DROP TABLE IF EXISTS admin_users;

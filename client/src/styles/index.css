@@ -1,0 +1,182 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .ui-control {
+    @apply w-full rounded-input border border-border bg-bg-surface px-4 py-3 text-sm text-text-primary placeholder:text-text-secondary/70 transition-colors focus:border-brand focus:outline-none;
+  }
+  .ui-control-error {
+    @apply border-danger;
+  }
+  .ui-chip {
+    @apply inline-flex items-center gap-2 rounded-full border border-border bg-bg-secondary/60 px-3 py-1.5 text-xs font-medium text-text-primary;
+  }
+  .ui-chip-remove {
+    @apply inline-flex h-5 w-5 items-center justify-center rounded-full text-text-secondary transition-colors hover:bg-white hover:text-danger;
+  }
+}
+
+/* latin-ext */
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+  src: url('../assets/fonts/PlusJakartaSans-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+  src: url('../assets/fonts/PlusJakartaSans-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+:root {
+  --color-bg-primary: #f5f1e8;
+  --color-bg-secondary: #ebe3d5;
+  --color-bg-deep: #1c2a21;
+  --color-surface: #fcfaf6;
+  --color-brand: #2f5c39;
+  --color-brand-hover: #244a2f;
+  --color-accent: #c86a4a;
+  --color-accent-hover: #b55b3e;
+  --color-accent-secondary: #7c8f63;
+  --color-text-primary: #19231b;
+  --color-text-secondary: #596359;
+  --color-text-inverse: #f6f2ea;
+  --color-border: #d9cfc0;
+  --color-border-strong: #bfb3a2;
+  --color-success: #2e7d32;
+  --color-warning: #c77700;
+  --color-danger: #b3261e;
+  --radius-card: 16px;
+  --radius-image: 16px;
+  --radius-button: 10px;
+  --radius-input: 10px;
+  --shadow-soft: 0 8px 24px rgba(27, 36, 29, 0.06);
+  --shadow-lift: 0 20px 50px rgba(27, 36, 29, 0.10);
+}
+
+html { scroll-behavior: smooth; overflow-x: clip; }
+body {
+  margin: 0;
+  background: var(--color-bg-primary);
+  color: var(--color-text-primary);
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  line-height: 1.65;
+  text-rendering: optimizeLegibility;
+  overflow-x: clip;
+}
+h1,h2,h3,h4 {
+  font-family: 'Newsreader', Georgia, serif;
+  font-weight: 500;
+  line-height: 1.08;
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+}
+img { max-width: 100%; height: auto; display: block; }
+a { color: inherit; text-decoration: none; }
+::selection { background: #d8e3d2; color: var(--color-text-primary); }
+
+h1, h2, h3, h4, h5, h6, p, span, li, dt, dd, blockquote, figcaption, small, label { cursor: default; }
+img, picture, video, canvas { cursor: default; }
+a, button, [role="button"], summary, label[for], select, input[type="checkbox"], input[type="radio"], input[type="file"] { cursor: pointer; }
+input:not([type]), input[type="text"], input[type="email"], input[type="tel"], input[type="number"], input[type="search"], input[type="password"], input[type="url"], textarea { cursor: text; }
+button:disabled, [aria-disabled="true"], input:disabled, select:disabled, textarea:disabled { cursor: not-allowed; }
+a *, button *, [role="button"] *, summary *, label[for] * { cursor: inherit; }
+
+*:focus-visible {
+  outline: 2px solid var(--color-brand);
+  outline-offset: 3px;
+}
+
+.skip-link {
+  position: absolute; left: 1rem; top: -100px; z-index: 100;
+  background: var(--color-brand); color: #fff; padding: 0.75rem 1rem; border-radius: var(--radius-button);
+}
+.skip-link:focus { top: 1rem; }
+
+/* Reveal on scroll */
+.reveal {
+  opacity: 1;
+  transform: none;
+  transition: opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1), transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+.reveal[data-reveal="pending"] {
+  opacity: 0;
+  transform: translateY(20px);
+}
+.reveal[data-reveal="visible"] {
+  opacity: 1;
+  transform: none;
+}
+
+/* Linija rasta - horizontal reveal */
+.grow-line {
+  height: 1px;
+  width: 100%;
+  background: linear-gradient(90deg, rgba(47,92,57,0.55), rgba(47,92,57,0.18) 60%, rgba(47,92,57,0));
+  transform-origin: left center;
+  transform: scaleX(1);
+  transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.5s ease;
+  opacity: 1;
+}
+.grow-line[data-reveal="pending"] {
+  transform: scaleX(0);
+  opacity: 0.6;
+}
+.grow-line[data-reveal="visible"] {
+  transform: scaleX(1);
+  opacity: 1;
+}
+
+/* Hero entrance */
+@keyframes hero-fade-up {
+  from { opacity: 0; transform: translateY(24px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes hero-fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+.hero-enter > * {
+  opacity: 0;
+  animation: hero-fade-up 0.7s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+.hero-enter > *:nth-child(1) { animation-delay: 0.05s; }
+.hero-enter > *:nth-child(2) { animation-delay: 0.14s; }
+.hero-enter > *:nth-child(3) { animation-delay: 0.24s; }
+.hero-enter > *:nth-child(4) { animation-delay: 0.34s; }
+.hero-enter > *:nth-child(5) { animation-delay: 0.44s; }
+.hero-media-enter {
+  animation: hero-fade-in 1s ease-out both;
+}
+
+/* Interactive polish */
+.hover-lift {
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.28s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.28s ease;
+}
+.hover-lift:hover { transform: translateY(-3px); }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+  .reveal, .reveal[data-reveal="pending"], .reveal[data-reveal="visible"],
+  .grow-line, .grow-line[data-reveal="pending"], .grow-line[data-reveal="visible"] {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+  .hero-enter > *, .hero-media-enter { opacity: 1 !important; animation: none !important; transform: none !important; }
+}
+
+@media print {
+  header, footer, .mobile-action-bar, .back-to-top, .cart-drawer, button { print-color-adjust: exact; }
+  a[href]::after { content: " (" attr(href) ")"; font-size: 0.9em; }
+}

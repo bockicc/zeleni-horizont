@@ -1,0 +1,162 @@
+- generic [ref=f3e3]:
+  - link "Preskoči na sadržaj" [ref=f3e4] [cursor=pointer]:
+    - /url: "#main-content"
+  - banner [ref=f3e5]:
+    - generic [ref=f3e7]:
+      - link "Zeleni Horizont Rasadnik & pejzaž" [ref=f3e8] [cursor=pointer]:
+        - /url: /
+        - generic [ref=f3e13]:
+          - generic [ref=f3e14]: Zeleni Horizont
+          - generic [ref=f3e15]: Rasadnik & pejzaž
+      - navigation "Glavna navigacija" [ref=f3e16]:
+        - link "Početna" [ref=f3e17] [cursor=pointer]:
+          - /url: /
+        - link "Katalog" [ref=f3e18] [cursor=pointer]:
+          - /url: /katalog
+        - link "Usluge" [ref=f3e20] [cursor=pointer]:
+          - /url: /usluge
+        - link "O nama" [ref=f3e21] [cursor=pointer]:
+          - /url: /o-nama
+        - link "Kontakt" [ref=f3e22] [cursor=pointer]:
+          - /url: /kontakt
+      - generic [ref=f3e23]:
+        - link "Zakaži konsultacije" [ref=f3e24] [cursor=pointer]:
+          - /url: /kontakt
+        - 'button "Otvori korpu, stavki: 0" [ref=f3e25] [cursor=pointer]'
+  - main [ref=f3e30]:
+    - generic [ref=f3e31]:
+      - img "Sadnice u rasadniku" [ref=f3e32]
+      - generic [ref=f3e39]:
+        - paragraph [ref=f3e40]: Katalog
+        - heading "Sadnice za voćnjak, vinograd i baštu" [level=1] [ref=f3e41]
+        - paragraph [ref=f3e42]: Pregledajte kompletan izbor voćnih sadnica, loznih kalemova i ruža. Pretražujte po nazivu, kategoriji i dostupnosti, i lako pronađite sadnicu koja odgovara vašem prostoru.
+        - generic [ref=f3e43]:
+          - generic [ref=f3e44]: "0"
+          - text: rezultata u ponudi
+    - generic [ref=f3e46]:
+      - complementary [ref=f3e47]:
+        - generic [ref=f3e48]:
+          - generic [ref=f3e49]:
+            - heading "Suži izbor" [level=2] [ref=f3e50]
+            - paragraph [ref=f3e51]: Podesite kategoriju, cenu i dostupnost
+          - button "Resetuj" [ref=f3e52] [cursor=pointer]
+        - generic [ref=f3e53]:
+          - generic [ref=f3e54]:
+            - generic [ref=f3e55]: Pretraga
+            - textbox "Pretraga" [ref=f3e56]:
+              - /placeholder: Srpski ili latinski naziv
+          - generic [ref=f3e57]:
+            - generic [ref=f3e58]: Kategorija
+            - combobox "Kategorija" [ref=f3e59] [cursor=pointer]:
+              - option "Sve kategorije" [selected]
+              - option "Jabuka"
+              - option "Šljiva"
+              - option "Lešnik"
+              - option "Višnja"
+              - option "Dunja"
+              - option "Trešnja"
+              - option "Kruška"
+              - option "Orah"
+              - option "Breskva"
+              - option "Kajsija"
+              - option "Mušmula"
+              - option "Nektarina"
+              - option "Badem"
+              - option "Stubasta jabuka"
+              - option "Bobičasto voće"
+              - option "Jagodičasto voće"
+              - option "Tropsko voće"
+              - option "Loza - stone bele sorte"
+              - option "Loza - stone crne sorte"
+              - option "Loza - vinske bele sorte"
+              - option "Loza - vinske crne sorte"
+              - option "Ruže - čajevke"
+              - option "Ruže - polijante"
+              - option "Ruže - puzavice"
+              - option "Ruže - stablašice"
+              - option "Ruže - mini ruže"
+          - generic [ref=f3e60]:
+            - generic [ref=f3e61]: Svetlost
+            - combobox "Svetlost" [ref=f3e62] [cursor=pointer]:
+              - option "Sve" [selected]
+              - option "Sunce"
+              - option "Polusenka"
+              - option "Hlad"
+          - generic [ref=f3e63]:
+            - paragraph [ref=f3e64]: Raspon cene (RSD)
+            - generic [ref=f3e65]:
+              - generic [ref=f3e66]:
+                - generic [ref=f3e67]: Cena od
+                - spinbutton "Cena od" [ref=f3e68]
+              - generic [ref=f3e69]:
+                - generic [ref=f3e70]: Cena do
+                - spinbutton "Cena do" [ref=f3e71]
+            - paragraph [ref=f3e72]: Unesite iznos u dinarima (RSD).
+          - generic [ref=f3e73] [cursor=pointer]:
+            - checkbox "Samo na stanju" [ref=f3e74]
+            - text: Samo na stanju
+      - generic [ref=f3e76]:
+        - generic [ref=f3e77]:
+          - paragraph [ref=f3e78]: Učitavanje kataloga...
+          - generic [ref=f3e79]:
+            - generic [ref=f3e80]: Sortiranje
+            - combobox "Sortiranje" [ref=f3e81] [cursor=pointer]:
+              - option "Najnovije" [selected]
+              - option "Cena rastuće"
+              - option "Cena opadajuće"
+              - option "Po nazivu"
+        - generic [ref=f3e82]:
+          - paragraph [ref=f3e83]: Brzi filteri
+          - generic [ref=f3e84]:
+            - button "Sve grupe" [ref=f3e85] [cursor=pointer]
+            - button "Voćne sadnice" [ref=f3e86] [cursor=pointer]
+            - button "Sadnice ruža" [ref=f3e87] [cursor=pointer]
+            - button "Lozni kalem" [ref=f3e88] [cursor=pointer]
+            - button "Bobičasto i tropsko voće" [ref=f3e89] [cursor=pointer]
+          - generic [ref=f3e90]:
+            - button "Sva svetlost" [ref=f3e91] [cursor=pointer]
+            - button "Sunce" [ref=f3e92] [cursor=pointer]
+            - button "Polusenka" [ref=f3e93] [cursor=pointer]
+            - button "Hlad" [ref=f3e94] [cursor=pointer]
+            - button "Na stanju" [ref=f3e95] [cursor=pointer]
+  - contentinfo [ref=f3e103]:
+    - generic [ref=f3e105]:
+      - generic [ref=f3e106]:
+        - generic [ref=f3e107]:
+          - link [ref=f3e108] [cursor=pointer]:
+            - /url: /
+            - generic [ref=f3e113]:
+              - paragraph [ref=f3e114]: Zeleni Horizont
+              - paragraph [ref=f3e115]: Rasadnik & pejzažna arhitektura
+          - paragraph [ref=f3e116]: Sadnice, planiranje i uređenje zelenih površina - sa pažnjom prema prostoru, sezoni i biljci koja u njemu treba da napreduje.
+          - generic [ref=f3e117]:
+            - link "Istraži katalog" [ref=f3e118] [cursor=pointer]:
+              - /url: /katalog
+            - link "Pošalji upit" [ref=f3e119] [cursor=pointer]:
+              - /url: /kontakt
+        - generic [ref=f3e120]:
+          - paragraph [ref=f3e121]: Navigacija
+          - navigation "Footer navigacija" [ref=f3e122]:
+            - link "Katalog biljaka" [ref=f3e123] [cursor=pointer]:
+              - /url: /katalog
+            - link "Usluge" [ref=f3e124] [cursor=pointer]:
+              - /url: /usluge
+            - link "O nama" [ref=f3e125] [cursor=pointer]:
+              - /url: /o-nama
+            - link "Kontakt" [ref=f3e126] [cursor=pointer]:
+              - /url: /kontakt
+        - generic [ref=f3e127]:
+          - paragraph [ref=f3e128]: Korisno
+          - navigation "Korisni linkovi" [ref=f3e129]:
+            - link "Korpa i porudžbina" [ref=f3e130] [cursor=pointer]:
+              - /url: /porudzbina
+            - link "Politika privatnosti" [ref=f3e131] [cursor=pointer]:
+              - /url: /politika-privatnosti
+            - link "Uslovi korišćenja" [ref=f3e132] [cursor=pointer]:
+              - /url: /uslovi-koriscenja
+        - generic [ref=f3e133]:
+          - paragraph [ref=f3e134]: Kontakt
+          - paragraph [ref=f3e136]: Kontakt podaci se trenutno potvrđuju. Za sva pitanja, pošaljite nam upit i odgovorićemo vam u najkraćem roku.
+      - generic [ref=f3e137]:
+        - paragraph [ref=f3e138]: © 2026 Zeleni Horizont. Sva prava zadržana.
+        - generic [ref=f3e139]: Rasadnik & pejzažna arhitektura

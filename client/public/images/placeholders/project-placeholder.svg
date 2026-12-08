@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Placeholder projekta">
+  <rect width="1200" height="800" fill="#F0EDE6"/>
+  <rect x="32" y="32" width="1136" height="736" fill="none" stroke="#E2DDD5"/>
+  <path d="M180 560l180-160 140 120 160-180 160 140 200-180" fill="none" stroke="#2D5A27" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="600" y="660" text-anchor="middle" font-family="Arial, sans-serif" font-size="32" fill="#5A6558">Fotografija projekta uskoro</text>
+</svg>

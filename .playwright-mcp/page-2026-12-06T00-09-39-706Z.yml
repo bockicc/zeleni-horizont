@@ -1,0 +1,403 @@
+- generic [ref=f5e3]:
+  - link "Preskoči na sadržaj" [ref=f5e4] [cursor=pointer]:
+    - /url: "#main-content"
+  - banner [ref=f5e5]:
+    - generic [ref=f5e7]:
+      - link "Zeleni Horizont Rasadnik & pejzaž" [ref=f5e8] [cursor=pointer]:
+        - /url: /
+        - generic [ref=f5e13]:
+          - generic [ref=f5e14]: Zeleni Horizont
+          - generic [ref=f5e15]: Rasadnik & pejzaž
+      - navigation "Glavna navigacija" [ref=f5e16]:
+        - link "Početna" [ref=f5e17] [cursor=pointer]:
+          - /url: /
+        - link "Katalog" [ref=f5e18] [cursor=pointer]:
+          - /url: /katalog
+        - link "Usluge" [ref=f5e20] [cursor=pointer]:
+          - /url: /usluge
+        - link "O nama" [ref=f5e21] [cursor=pointer]:
+          - /url: /o-nama
+        - link "Kontakt" [ref=f5e22] [cursor=pointer]:
+          - /url: /kontakt
+      - generic [ref=f5e23]:
+        - link "Zakaži konsultacije" [ref=f5e24] [cursor=pointer]:
+          - /url: /kontakt
+        - 'button "Otvori korpu, stavki: 0" [ref=f5e25] [cursor=pointer]'
+  - main [ref=f5e30]:
+    - generic [ref=f5e31]:
+      - img "Sadnice u rasadniku" [ref=f5e32]
+      - generic [ref=f5e39]:
+        - paragraph [ref=f5e40]: Katalog
+        - heading "Sadnice za voćnjak, vinograd i baštu" [level=1] [ref=f5e41]
+        - paragraph [ref=f5e42]: Pregledajte kompletan izbor voćnih sadnica, loznih kalemova i ruža. Pretražujte po nazivu, kategoriji i dostupnosti, i lako pronađite sadnicu koja odgovara vašem prostoru.
+        - generic [ref=f5e43]:
+          - generic [ref=f5e44]: "196"
+          - text: rezultata u ponudi
+    - generic [ref=f5e46]:
+      - complementary [ref=f5e47]:
+        - generic [ref=f5e48]:
+          - generic [ref=f5e49]:
+            - heading "Suži izbor" [level=2] [ref=f5e50]
+            - paragraph [ref=f5e51]: Podesite kategoriju, cenu i dostupnost
+          - button "Resetuj" [ref=f5e52] [cursor=pointer]
+        - generic [ref=f5e53]:
+          - generic [ref=f5e54]:
+            - generic [ref=f5e55]: Pretraga
+            - textbox "Pretraga" [ref=f5e57]:
+              - /placeholder: Srpski ili latinski naziv
+          - generic [ref=f5e58]:
+            - generic [ref=f5e59]: Grupa
+            - combobox "Grupa" [ref=f5e60] [cursor=pointer]:
+              - option "Sve grupe" [selected]
+              - option "Voćne sadnice"
+              - option "Sadnice ruža"
+              - option "Lozni kalem"
+              - option "Bobičasto i tropsko voće"
+          - generic [ref=f5e61]:
+            - generic [ref=f5e62]: Kategorija
+            - combobox "Kategorija" [ref=f5e63] [cursor=pointer]:
+              - option "Sve kategorije" [selected]
+              - option "Jabuka"
+              - option "Šljiva"
+              - option "Lešnik"
+              - option "Višnja"
+              - option "Dunja"
+              - option "Trešnja"
+              - option "Kruška"
+              - option "Orah"
+              - option "Breskva"
+              - option "Kajsija"
+              - option "Mušmula"
+              - option "Nektarina"
+              - option "Badem"
+              - option "Stubasta jabuka"
+              - option "Bobičasto voće"
+              - option "Jagodičasto voće"
+              - option "Tropsko voće"
+              - option "Loza - stone bele sorte"
+              - option "Loza - stone crne sorte"
+              - option "Loza - vinske bele sorte"
+              - option "Loza - vinske crne sorte"
+              - option "Ruže - čajevke"
+              - option "Ruže - polijante"
+              - option "Ruže - puzavice"
+              - option "Ruže - stablašice"
+              - option "Ruže - mini ruže"
+          - generic [ref=f5e64]:
+            - generic [ref=f5e65]: Svetlost
+            - combobox "Svetlost" [ref=f5e66] [cursor=pointer]:
+              - option "Sve" [selected]
+              - option "Sunce"
+              - option "Polusenka"
+              - option "Hlad"
+          - generic [ref=f5e67]:
+            - paragraph [ref=f5e68]: Raspon cene (RSD)
+            - generic [ref=f5e69]:
+              - generic [ref=f5e70]:
+                - generic [ref=f5e71]: Cena od
+                - spinbutton "Cena od" [ref=f5e72]
+              - generic [ref=f5e73]:
+                - generic [ref=f5e74]: Cena do
+                - spinbutton "Cena do" [ref=f5e75]
+            - paragraph [ref=f5e76]: Unesite iznos u dinarima (RSD).
+          - generic [ref=f5e77] [cursor=pointer]:
+            - checkbox "Samo na stanju" [ref=f5e78]
+            - text: Samo na stanju
+      - generic [ref=f5e79]:
+        - generic [ref=f5e81]:
+          - paragraph [ref=f5e82]:
+            - text: Prikazano
+            - generic [ref=f5e131]: 1-12
+            - text: od 196 rezultata
+          - generic [ref=f5e83]:
+            - generic [ref=f5e84]: Sortiranje
+            - combobox "Sortiranje" [ref=f5e85] [cursor=pointer]:
+              - option "Najnovije" [selected]
+              - option "Cena rastuće"
+              - option "Cena opadajuće"
+              - option "Po nazivu"
+        - generic [ref=f5e132]:
+          - article [ref=f5e134]:
+            - 'link "Pogledaj detalje: Mini ruža - Bela mini (White mini)" [ref=f5e135] [cursor=pointer]':
+              - /url: /katalog/mini-ruza-bela-mini-white-mini
+              - img "Mini ruža - Bela mini (White mini)" [ref=f5e136]
+              - generic [ref=f5e139]: Ruže - Mini ruže
+              - generic [ref=f5e141]:
+                - generic [ref=f5e142]:
+                  - paragraph [ref=f5e143]: Cena od
+                  - paragraph [ref=f5e144]: 200 RSD
+                - generic [ref=f5e145]: Na stanju
+            - generic [ref=f5e146]:
+              - heading [level=3] [ref=f5e147]:
+                - link "Mini ruža - Bela mini (White mini)" [ref=f5e148] [cursor=pointer]:
+                  - /url: /katalog/mini-ruza-bela-mini-white-mini
+              - paragraph [ref=f5e149]: Rosa
+              - generic [ref=f5e150]: Sunce
+              - link "Pogledaj detalje" [ref=f5e153] [cursor=pointer]:
+                - /url: /katalog/mini-ruza-bela-mini-white-mini
+                - generic [aria-hidden] [ref=f5e155]: →
+          - article [ref=f5e157]:
+            - 'link "Pogledaj detalje: Mini ruža - Pink Feri (Pink Fairy)" [ref=f5e158] [cursor=pointer]':
+              - /url: /katalog/mini-ruza-pink-feri-pink-fairy
+              - img "Mini ruža - Pink Feri (Pink Fairy)" [ref=f5e159]
+              - generic [ref=f5e162]: Ruže - Mini ruže
+              - generic [ref=f5e164]:
+                - generic [ref=f5e165]:
+                  - paragraph [ref=f5e166]: Cena od
+                  - paragraph [ref=f5e167]: 200 RSD
+                - generic [ref=f5e168]: Na stanju
+            - generic [ref=f5e169]:
+              - heading [level=3] [ref=f5e170]:
+                - link "Mini ruža - Pink Feri (Pink Fairy)" [ref=f5e171] [cursor=pointer]:
+                  - /url: /katalog/mini-ruza-pink-feri-pink-fairy
+              - paragraph [ref=f5e172]: Rosa
+              - generic [ref=f5e173]: Sunce
+              - link "Pogledaj detalje" [ref=f5e176] [cursor=pointer]:
+                - /url: /katalog/mini-ruza-pink-feri-pink-fairy
+                - generic [aria-hidden] [ref=f5e178]: →
+          - article [ref=f5e180]:
+            - 'link "Pogledaj detalje: Mini ruža - Oranž Juvel (Orange Jewel)" [ref=f5e181] [cursor=pointer]':
+              - /url: /katalog/mini-ruza-oranz-juvel-orange-jewel
+              - img "Mini ruža - Oranž Juvel (Orange Jewel)" [ref=f5e182]
+              - generic [ref=f5e185]: Ruže - Mini ruže
+              - generic [ref=f5e187]:
+                - generic [ref=f5e188]:
+                  - paragraph [ref=f5e189]: Cena od
+                  - paragraph [ref=f5e190]: 200 RSD
+                - generic [ref=f5e191]: Na stanju
+            - generic [ref=f5e192]:
+              - heading [level=3] [ref=f5e193]:
+                - link "Mini ruža - Oranž Juvel (Orange Jewel)" [ref=f5e194] [cursor=pointer]:
+                  - /url: /katalog/mini-ruza-oranz-juvel-orange-jewel
+              - paragraph [ref=f5e195]: Rosa
+              - generic [ref=f5e196]: Sunce
+              - link "Pogledaj detalje" [ref=f5e199] [cursor=pointer]:
+                - /url: /katalog/mini-ruza-oranz-juvel-orange-jewel
+                - generic [aria-hidden] [ref=f5e201]: →
+          - article [ref=f5e203]:
+            - 'link "Pogledaj detalje: Mini ruža - Danko Pišta" [ref=f5e204] [cursor=pointer]':
+              - /url: /katalog/mini-ruza-danko-pista
+              - img "Mini ruža - Danko Pišta" [ref=f5e205]
+              - generic [ref=f5e208]: Ruže - Mini ruže
+              - generic [ref=f5e210]:
+                - generic [ref=f5e211]:
+                  - paragraph [ref=f5e212]: Cena od
+                  - paragraph [ref=f5e213]: 200 RSD
+                - generic [ref=f5e214]: Na stanju
+            - generic [ref=f5e215]:
+              - heading [level=3] [ref=f5e216]:
+                - link "Mini ruža - Danko Pišta" [ref=f5e217] [cursor=pointer]:
+                  - /url: /katalog/mini-ruza-danko-pista
+              - paragraph [ref=f5e218]: Rosa
+              - generic [ref=f5e219]: Sunce
+              - link "Pogledaj detalje" [ref=f5e222] [cursor=pointer]:
+                - /url: /katalog/mini-ruza-danko-pista
+                - generic [aria-hidden] [ref=f5e224]: →
+          - article [ref=f5e226]:
+            - 'link "Pogledaj detalje: Mini ruža - Alberih (Alberich)" [ref=f5e227] [cursor=pointer]':
+              - /url: /katalog/mini-ruza-alberih-alberich
+              - img "Mini ruža - Alberih (Alberich)" [ref=f5e228]
+              - generic [ref=f5e231]: Ruže - Mini ruže
+              - generic [ref=f5e233]:
+                - generic [ref=f5e234]:
+                  - paragraph [ref=f5e235]: Cena od
+                  - paragraph [ref=f5e236]: 200 RSD
+                - generic [ref=f5e237]: Na stanju
+            - generic [ref=f5e238]:
+              - heading [level=3] [ref=f5e239]:
+                - link "Mini ruža - Alberih (Alberich)" [ref=f5e240] [cursor=pointer]:
+                  - /url: /katalog/mini-ruza-alberih-alberich
+              - paragraph [ref=f5e241]: Rosa
+              - generic [ref=f5e242]: Sunce
+              - link "Pogledaj detalje" [ref=f5e245] [cursor=pointer]:
+                - /url: /katalog/mini-ruza-alberih-alberich
+                - generic [aria-hidden] [ref=f5e247]: →
+          - article [ref=f5e249]:
+            - 'link "Pogledaj detalje: Ruža stablašica Stablašica – Trobojna" [ref=f5e250] [cursor=pointer]':
+              - /url: /katalog/ruza-stablasica-trobojna
+              - img "Ruža stablašica Stablašica – Trobojna" [ref=f5e251]
+              - generic [ref=f5e254]: Ruže - Stablašice
+              - generic [ref=f5e256]:
+                - generic [ref=f5e257]:
+                  - paragraph [ref=f5e258]: Cena od
+                  - paragraph [ref=f5e259]: 500 RSD
+                - generic [ref=f5e260]: Na stanju
+            - generic [ref=f5e261]:
+              - heading [level=3] [ref=f5e262]:
+                - link "Ruža stablašica Stablašica – Trobojna" [ref=f5e263] [cursor=pointer]:
+                  - /url: /katalog/ruza-stablasica-trobojna
+              - paragraph [ref=f5e264]: Rosa
+              - generic [ref=f5e265]: Sunce
+              - link "Pogledaj detalje" [ref=f5e268] [cursor=pointer]:
+                - /url: /katalog/ruza-stablasica-trobojna
+                - generic [aria-hidden] [ref=f5e270]: →
+          - article [ref=f5e272]:
+            - 'link "Pogledaj detalje: Ruža stablašica Stablašica – Skarlet" [ref=f5e273] [cursor=pointer]':
+              - /url: /katalog/ruza-stablasica-skarlet
+              - img "Ruža stablašica Stablašica – Skarlet" [ref=f5e274]
+              - generic [ref=f5e277]: Ruže - Stablašice
+              - generic [ref=f5e279]:
+                - generic [ref=f5e280]:
+                  - paragraph [ref=f5e281]: Cena od
+                  - paragraph [ref=f5e282]: 500 RSD
+                - generic [ref=f5e283]: Na stanju
+            - generic [ref=f5e284]:
+              - heading [level=3] [ref=f5e285]:
+                - link "Ruža stablašica Stablašica – Skarlet" [ref=f5e286] [cursor=pointer]:
+                  - /url: /katalog/ruza-stablasica-skarlet
+              - paragraph [ref=f5e287]: Rosa
+              - generic [ref=f5e288]: Sunce
+              - link "Pogledaj detalje" [ref=f5e291] [cursor=pointer]:
+                - /url: /katalog/ruza-stablasica-skarlet
+                - generic [aria-hidden] [ref=f5e293]: →
+          - article [ref=f5e295]:
+            - 'link "Pogledaj detalje: Ruža stablašica Stablašica – Šarl De Gol" [ref=f5e296] [cursor=pointer]':
+              - /url: /katalog/ruza-stablasica-sarl-de-gol
+              - img "Ruža stablašica Stablašica – Šarl De Gol" [ref=f5e297]
+              - generic [ref=f5e300]: Ruže - Stablašice
+              - generic [ref=f5e302]:
+                - generic [ref=f5e303]:
+                  - paragraph [ref=f5e304]: Cena od
+                  - paragraph [ref=f5e305]: 500 RSD
+                - generic [ref=f5e306]: Na stanju
+            - generic [ref=f5e307]:
+              - heading [level=3] [ref=f5e308]:
+                - link "Ruža stablašica Stablašica – Šarl De Gol" [ref=f5e309] [cursor=pointer]:
+                  - /url: /katalog/ruza-stablasica-sarl-de-gol
+              - paragraph [ref=f5e310]: Rosa
+              - generic [ref=f5e311]: Sunce
+              - link "Pogledaj detalje" [ref=f5e314] [cursor=pointer]:
+                - /url: /katalog/ruza-stablasica-sarl-de-gol
+                - generic [aria-hidden] [ref=f5e316]: →
+          - article [ref=f5e318]:
+            - 'link "Pogledaj detalje: Ruža stablašica Stablašica – Samba" [ref=f5e319] [cursor=pointer]':
+              - /url: /katalog/ruza-stablasica-samba
+              - img "Ruža stablašica Stablašica – Samba" [ref=f5e320]
+              - generic [ref=f5e323]: Ruže - Stablašice
+              - generic [ref=f5e325]:
+                - generic [ref=f5e326]:
+                  - paragraph [ref=f5e327]: Cena od
+                  - paragraph [ref=f5e328]: 500 RSD
+                - generic [ref=f5e329]: Na stanju
+            - generic [ref=f5e330]:
+              - heading [level=3] [ref=f5e331]:
+                - link "Ruža stablašica Stablašica – Samba" [ref=f5e332] [cursor=pointer]:
+                  - /url: /katalog/ruza-stablasica-samba
+              - paragraph [ref=f5e333]: Rosa
+              - generic [ref=f5e334]: Sunce
+              - link "Pogledaj detalje" [ref=f5e337] [cursor=pointer]:
+                - /url: /katalog/ruza-stablasica-samba
+                - generic [aria-hidden] [ref=f5e339]: →
+          - article [ref=f5e341]:
+            - 'link "Pogledaj detalje: Ruža stablašica Stablašica – Rumba" [ref=f5e342] [cursor=pointer]':
+              - /url: /katalog/ruza-stablasica-rumba
+              - img "Ruža stablašica Stablašica – Rumba" [ref=f5e343]
+              - generic [ref=f5e346]: Ruže - Stablašice
+              - generic [ref=f5e348]:
+                - generic [ref=f5e349]:
+                  - paragraph [ref=f5e350]: Cena od
+                  - paragraph [ref=f5e351]: 500 RSD
+                - generic [ref=f5e352]: Na stanju
+            - generic [ref=f5e353]:
+              - heading [level=3] [ref=f5e354]:
+                - link "Ruža stablašica Stablašica – Rumba" [ref=f5e355] [cursor=pointer]:
+                  - /url: /katalog/ruza-stablasica-rumba
+              - paragraph [ref=f5e356]: Rosa
+              - generic [ref=f5e357]: Sunce
+              - link "Pogledaj detalje" [ref=f5e360] [cursor=pointer]:
+                - /url: /katalog/ruza-stablasica-rumba
+                - generic [aria-hidden] [ref=f5e362]: →
+          - article [ref=f5e364]:
+            - 'link "Pogledaj detalje: Ruža stablašica Stablašica – Pink" [ref=f5e365] [cursor=pointer]':
+              - /url: /katalog/ruza-stablasica-pink
+              - img "Ruža stablašica Stablašica – Pink" [ref=f5e366]
+              - generic [ref=f5e369]: Ruže - Stablašice
+              - generic [ref=f5e371]:
+                - generic [ref=f5e372]:
+                  - paragraph [ref=f5e373]: Cena od
+                  - paragraph [ref=f5e374]: 500 RSD
+                - generic [ref=f5e375]: Na stanju
+            - generic [ref=f5e376]:
+              - heading [level=3] [ref=f5e377]:
+                - link "Ruža stablašica Stablašica – Pink" [ref=f5e378] [cursor=pointer]:
+                  - /url: /katalog/ruza-stablasica-pink
+              - paragraph [ref=f5e379]: Rosa
+              - generic [ref=f5e380]: Sunce
+              - link "Pogledaj detalje" [ref=f5e383] [cursor=pointer]:
+                - /url: /katalog/ruza-stablasica-pink
+                - generic [aria-hidden] [ref=f5e385]: →
+          - article [ref=f5e387]:
+            - 'link "Pogledaj detalje: Ruža stablašica Stablašica – Perla" [ref=f5e388] [cursor=pointer]':
+              - /url: /katalog/ruza-stablasica-perla
+              - img "Ruža stablašica Stablašica – Perla" [ref=f5e389]
+              - generic [ref=f5e392]: Ruže - Stablašice
+              - generic [ref=f5e394]:
+                - generic [ref=f5e395]:
+                  - paragraph [ref=f5e396]: Cena od
+                  - paragraph [ref=f5e397]: 500 RSD
+                - generic [ref=f5e398]: Na stanju
+            - generic [ref=f5e399]:
+              - heading [level=3] [ref=f5e400]:
+                - link "Ruža stablašica Stablašica – Perla" [ref=f5e401] [cursor=pointer]:
+                  - /url: /katalog/ruza-stablasica-perla
+              - paragraph [ref=f5e402]: Rosa
+              - generic [ref=f5e403]: Sunce
+              - link "Pogledaj detalje" [ref=f5e406] [cursor=pointer]:
+                - /url: /katalog/ruza-stablasica-perla
+                - generic [aria-hidden] [ref=f5e408]: →
+        - generic [ref=f5e409]:
+          - generic [ref=f5e410]:
+            - button "Prethodna" [disabled] [ref=f5e411]
+            - button "Strana 1" [ref=f5e412] [cursor=pointer]: "1"
+            - button "Strana 2" [ref=f5e413] [cursor=pointer]: "2"
+            - generic [aria-hidden] [ref=f5e414]: …
+            - button "Strana 17" [ref=f5e415] [cursor=pointer]: "17"
+            - button "Sledeća" [ref=f5e416] [cursor=pointer]
+          - paragraph [ref=f5e417]: Strana 1 od 17
+        - generic [ref=f5e418]:
+          - generic [ref=f5e419]:
+            - paragraph [ref=f5e420]: Ne nalazite ono što tražite?
+            - paragraph [ref=f5e421]: Pošaljite nam upit i pomoći ćemo vam da pronađete sadnicu za vaš prostor.
+          - link "Pošaljite upit" [ref=f5e422] [cursor=pointer]:
+            - /url: /kontakt
+  - contentinfo [ref=f5e93]:
+    - generic [ref=f5e95]:
+      - generic [ref=f5e96]:
+        - generic [ref=f5e97]:
+          - link [ref=f5e98] [cursor=pointer]:
+            - /url: /
+            - generic [ref=f5e103]:
+              - paragraph [ref=f5e104]: Zeleni Horizont
+              - paragraph [ref=f5e105]: Rasadnik & pejzažna arhitektura
+          - paragraph [ref=f5e106]: Sadnice, planiranje i uređenje zelenih površina - sa pažnjom prema prostoru, sezoni i biljci koja u njemu treba da napreduje.
+          - generic [ref=f5e107]:
+            - link "Istraži katalog" [ref=f5e108] [cursor=pointer]:
+              - /url: /katalog
+            - link "Pošalji upit" [ref=f5e109] [cursor=pointer]:
+              - /url: /kontakt
+        - generic [ref=f5e110]:
+          - paragraph [ref=f5e111]: Navigacija
+          - navigation "Footer navigacija" [ref=f5e112]:
+            - link "Katalog biljaka" [ref=f5e113] [cursor=pointer]:
+              - /url: /katalog
+            - link "Usluge" [ref=f5e114] [cursor=pointer]:
+              - /url: /usluge
+            - link "O nama" [ref=f5e115] [cursor=pointer]:
+              - /url: /o-nama
+            - link "Kontakt" [ref=f5e116] [cursor=pointer]:
+              - /url: /kontakt
+        - generic [ref=f5e117]:
+          - paragraph [ref=f5e118]: Korisno
+          - navigation "Korisni linkovi" [ref=f5e119]:
+            - link "Korpa i porudžbina" [ref=f5e120] [cursor=pointer]:
+              - /url: /porudzbina
+            - link "Politika privatnosti" [ref=f5e121] [cursor=pointer]:
+              - /url: /politika-privatnosti
+            - link "Uslovi korišćenja" [ref=f5e122] [cursor=pointer]:
+              - /url: /uslovi-koriscenja
+        - generic [ref=f5e123]:
+          - paragraph [ref=f5e124]: Kontakt
+          - paragraph [ref=f5e126]: Kontakt podaci se trenutno potvrđuju. Za sva pitanja, pošaljite nam upit i odgovorićemo vam u najkraćem roku.
+      - generic [ref=f5e127]:
+        - paragraph [ref=f5e128]: © 2026 Zeleni Horizont. Sva prava zadržana.
+        - generic [ref=f5e129]: Rasadnik & pejzažna arhitektura

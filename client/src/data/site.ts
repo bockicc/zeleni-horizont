@@ -1,0 +1,18 @@
+export const siteConfig = {
+  name: 'Zeleni Horizont',
+  tagline: 'Rasadnik sadnica i studio za pejzažnu arhitekturu',
+  phone: '[PLACEHOLDER_PHONE]',
+  phoneHref: 'tel:[PLACEHOLDER_PHONE]',
+  email: '[PLACEHOLDER_EMAIL]',
+  emailHref: 'mailto:[PLACEHOLDER_EMAIL]',
+  address: '[PLACEHOLDER_ADDRESS]',
+  city: '[PLACEHOLDER_CITY]',
+  hours: '[PLACEHOLDER_WORKING_HOURS]',
+  domain: '[PLACEHOLDER_DOMAIN]',
+  instagram: '[PLACEHOLDER_INSTAGRAM_URL]',
+  facebook: '[PLACEHOLDER_FACEBOOK_URL]',
+  viber: '[PLACEHOLDER_VIBER_LINK]',
+  whatsapp: '[PLACEHOLDER_WHATSAPP_LINK]',
+  mapQuery: '[PLACEHOLDER_MAP_QUERY_OR_COORDINATES]',
+  footerCredit: '[PLACEHOLDER_FOOTER_CREDIT]',
+};

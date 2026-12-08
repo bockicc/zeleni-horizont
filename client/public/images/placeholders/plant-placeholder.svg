@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Placeholder biljke">
+  <rect width="800" height="600" fill="#F0EDE6"/>
+  <rect x="24" y="24" width="752" height="552" fill="none" stroke="#E2DDD5"/>
+  <g fill="none" stroke="#2D5A27" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M400 430V250"/>
+    <path d="M400 290c-40-20-70-60-70-100 45 5 75 30 95 60"/>
+    <path d="M400 330c45-15 80-55 85-105-50 0-90 25-110 60"/>
+  </g>
+  <text x="400" y="500" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" fill="#5A6558">Fotografija uskoro</text>
+</svg>

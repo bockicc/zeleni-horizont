@@ -1,0 +1,94 @@
+- generic [ref=f4e3]:
+  - link "Preskoči na sadržaj" [ref=f4e4] [cursor=pointer]:
+    - /url: "#main-content"
+  - banner [ref=f4e5]:
+    - generic [ref=f4e7]:
+      - link "Zeleni Horizont" [ref=f4e8] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f4e15]:
+        - 'button "Otvori korpu, stavki: 0" [ref=f4e16] [cursor=pointer]'
+        - button "Otvori meni" [ref=f4e21] [cursor=pointer]
+  - main [ref=f4e23]:
+    - generic [ref=f4e24]:
+      - img "Sadnice u rasadniku" [ref=f4e25]
+      - generic [ref=f4e32]:
+        - paragraph [ref=f4e33]: Katalog
+        - heading "Sadnice za voćnjak, vinograd i baštu" [level=1] [ref=f4e34]
+        - paragraph [ref=f4e35]: Pregledajte kompletan izbor voćnih sadnica, loznih kalemova i ruža. Pretražujte po nazivu, kategoriji i dostupnosti, i lako pronađite sadnicu koja odgovara vašem prostoru.
+        - generic [ref=f4e36]:
+          - generic [ref=f4e37]: "0"
+          - text: rezultata u ponudi
+    - generic [ref=f4e38]:
+      - button "Filteri Prikaži" [ref=f4e40] [cursor=pointer]:
+        - generic [ref=f4e41]: Filteri
+        - generic [ref=f4e42]: Prikaži
+      - generic [ref=f4e45]:
+        - generic [ref=f4e46]:
+          - paragraph [ref=f4e47]: Učitavanje kataloga...
+          - generic [ref=f4e48]:
+            - generic [ref=f4e49]: Sortiranje
+            - combobox "Sortiranje" [ref=f4e50] [cursor=pointer]:
+              - option "Najnovije" [selected]
+              - option "Cena rastuće"
+              - option "Cena opadajuće"
+              - option "Po nazivu"
+        - generic [ref=f4e51]:
+          - paragraph [ref=f4e52]: Brzi filteri
+          - generic [ref=f4e53]:
+            - button "Sve grupe" [ref=f4e54] [cursor=pointer]
+            - button "Voćne sadnice" [ref=f4e55] [cursor=pointer]
+            - button "Sadnice ruža" [ref=f4e56] [cursor=pointer]
+            - button "Lozni kalem" [ref=f4e57] [cursor=pointer]
+            - button "Bobičasto i tropsko voće" [ref=f4e58] [cursor=pointer]
+          - generic [ref=f4e59]:
+            - button "Sva svetlost" [ref=f4e60] [cursor=pointer]
+            - button "Sunce" [ref=f4e61] [cursor=pointer]
+            - button "Polusenka" [ref=f4e62] [cursor=pointer]
+            - button "Hlad" [ref=f4e63] [cursor=pointer]
+            - button "Na stanju" [ref=f4e64] [cursor=pointer]
+  - contentinfo [ref=f4e72]:
+    - generic [ref=f4e74]:
+      - generic [ref=f4e75]:
+        - generic [ref=f4e76]:
+          - link [ref=f4e77] [cursor=pointer]:
+            - /url: /
+            - generic [ref=f4e82]:
+              - paragraph [ref=f4e83]: Zeleni Horizont
+              - paragraph [ref=f4e84]: Rasadnik & pejzažna arhitektura
+          - paragraph [ref=f4e85]: Sadnice, planiranje i uređenje zelenih površina - sa pažnjom prema prostoru, sezoni i biljci koja u njemu treba da napreduje.
+          - generic [ref=f4e86]:
+            - link "Istraži katalog" [ref=f4e87] [cursor=pointer]:
+              - /url: /katalog
+            - link "Pošalji upit" [ref=f4e88] [cursor=pointer]:
+              - /url: /kontakt
+        - generic [ref=f4e89]:
+          - paragraph [ref=f4e90]: Navigacija
+          - navigation "Footer navigacija" [ref=f4e91]:
+            - link "Katalog biljaka" [ref=f4e92] [cursor=pointer]:
+              - /url: /katalog
+            - link "Usluge" [ref=f4e93] [cursor=pointer]:
+              - /url: /usluge
+            - link "O nama" [ref=f4e94] [cursor=pointer]:
+              - /url: /o-nama
+            - link "Kontakt" [ref=f4e95] [cursor=pointer]:
+              - /url: /kontakt
+        - generic [ref=f4e96]:
+          - paragraph [ref=f4e97]: Korisno
+          - navigation "Korisni linkovi" [ref=f4e98]:
+            - link "Korpa i porudžbina" [ref=f4e99] [cursor=pointer]:
+              - /url: /porudzbina
+            - link "Politika privatnosti" [ref=f4e100] [cursor=pointer]:
+              - /url: /politika-privatnosti
+            - link "Uslovi korišćenja" [ref=f4e101] [cursor=pointer]:
+              - /url: /uslovi-koriscenja
+        - generic [ref=f4e102]:
+          - paragraph [ref=f4e103]: Kontakt
+          - paragraph [ref=f4e105]: Kontakt podaci se trenutno potvrđuju. Za sva pitanja, pošaljite nam upit i odgovorićemo vam u najkraćem roku.
+      - generic [ref=f4e106]:
+        - paragraph [ref=f4e107]: © 2026 Zeleni Horizont. Sva prava zadržana.
+        - generic [ref=f4e108]: Rasadnik & pejzažna arhitektura
+  - generic [ref=f4e111]:
+    - link "Kontakt" [ref=f4e112] [cursor=pointer]:
+      - /url: /kontakt
+    - link "Pišite nam" [ref=f4e113] [cursor=pointer]:
+      - /url: /kontakt

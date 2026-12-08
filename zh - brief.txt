@@ -1,0 +1,116 @@
+Projektni brif: Zeleni Horizont (Full-Stack E-Commerce & Pejzažna arhitektura)
+1. Vizija i identitet brenda
+Delatnost: Rasadnik sadnica i studio za pejzažnu arhitekturu i uređenje dvorišta (B2C i B2B).
+
+Atmosfera i ton: Miran, organski, profesionalan i pouzdan izgled sa dosta "vazduha" (belog prostora), bez agresivnih pop-up prozora i generičkih "tech" šablona. Tekstovi na sajtu su isključivo na prirodnom srpskom jeziku (ekavica), uz latinske nazive biljaka u kurzivu.
+
+Arhitektura: Multipage (višestranični sajt) sa čistim URL-ovima (/, /katalog, /katalog/:slug, /usluge, /o-nama, /kontakt, /porudzbina, /admin).
+
+Responzivnost: Mobile-first pristup — sajt mora raditi besprekorno i brzo na mobilnim telefonima i na desktop ekranima.
+
+2. Vizuelni identitet (Boje, tipografija i stil)
+Primarna pozadina (Topla krem / Alabaster): #F9F8F6 — glavna podloga stranica.
+
+Sekundarna pozadina (Blago peskovita): #F0EDE6 — pozadina kartica, filtera i sekcija koje treba blago izdvojiti.
+
+Primarna boja brenda (Duboka šumsko zelena): #2D5A27 (hover: #1E3F1A) — glavni naslovi, primarna dugmad, aktivni linkovi, ikonice.
+
+Glavni akcenat (Topla terakota): #C86D51 (hover: #B05A3F) — CTA baneri, bedževi i ključne akcije.
+
+Sekundarni akcenat (Topli oker): #E9D758 — suptilni detalji, oznake za sunčane biljke ili zvezdice (koristiti umereno sa tamnim tekstom).
+
+Tekst:
+
+Glavni tekst (Šumski mrak): #1C241B
+
+Sekundarni tekst (Maslinasto-siva): #5A6558
+
+Ivice i linije (Border): #E2DDD5
+
+Statusne boje za lager i admin:
+
+Na stanju: #2E7D32
+
+Malo na stanju: #ED6C02
+
+Rasprodato: #C62828
+
+Tipografija i oblik elemenata: Elegantan serif font za naslove (Fraunces, Lora ili Playfair Display) u kombinaciji sa čistim sans-serif fontom za interfejs i tekst (Plus Jakarta Sans ili Inter). Blago zaobljene ivice (8px–12px na karticama/slikama, 6px–8px na dugmadima) i diskretne senke.
+
+3. Struktura javnog dela sajta (Frontend za posetioce)
+A. Početna (/)
+Hero sekcija: Široka fotografija uređenog dvorišta/rasadnika, jasan naslov, podnaslov i dva dugmeta (Istraži katalog i Zakaži konsultacije).
+
+Traka poverenja: Ključne brojke (npr. 15+ godina iskustva, 400+ uređenih dvorišta, 100% domaća proizvodnja).
+
+Izdvojene kategorije: Brzi vizuelni ulaz u glavne grupe biljaka.
+
+Najtraženije iz rasadnika: 4–6 kartica najprodavanijih sadnica sa brzim izborom varijacije i dodavanjem u korpu.
+
+Pregled usluga i sezonski savet: Kratak uvod u pejzažnu arhitekturu + beleška agronoma (sezonska preporuka sadnje/nege) i mini galerija/utisci klijenata.
+
+B. Katalog biljaka (/katalog)
+Obim: Dizajnirano za 80–150 startnih artikala, spremno za skaliranje na hiljade proizvoda.
+
+Pretraga i filteri: Pretraga po srpskom i latinskom nazivu, filter po kategoriji (Četinari, Lišćari, Ukrasno šiblje, Perene i trajnice, Voćne sadnice, Mediteransko i začinsko bilje, Supstrati i oprema), filter po svetlosti (Sunce, Polusenka, Hlad), raspon cene i prekidač Samo na stanju.
+
+Sortiranje: Najnovije, Cena (rastuće / opadajuće), Po nazivu.
+
+Kartice proizvoda: Fotografija (sa blagim zoom efektom na hover), srpski i latinski naziv, početna cena (od X RSD), status lagera i brza akcija.
+
+C. Detalji pojedinačne biljke (/katalog/:slug)
+Galerija fotografija biljke (glavna slika + minijature).
+
+Izbor varijacije: Dugmići ili meni za veličinu saksije / visinu sadnice (npr. 2L (25–30 cm), 5L (50–60 cm), 10L (80–100 cm)). Promena varijacije uživo menja cenu, šifru artikla (SKU) i tačno stanje na lageru.
+
+Detaljan opis i pregledna tabela uslova nege (položaj/svetlost, zalivanje, otpornost na mraz, maksimalna visina i širina rasta).
+
+Birač količine i dugme Dodaj u korpu (ili opcija za slanje upita ako je artikal trenutno rasprodat).
+
+Sekcija Slične biljke iz iste kategorije.
+
+D. Usluge i pejzažno uređenje (/usluge)
+Detaljan prikaz 4 ključne usluge: Projektovanje i 3D plan dvorišta, Sadnja i formiranje zelenih površina, Postavljanje tepih i sejanih travnjaka, Automatski sistemi za navodnjavanje.
+
+Galerija realizovanih projekata: Filtrirana mreža fotografija sa Lightbox prikazom preko celog ekrana i opisom izvedenih radova.
+
+Proces saradnje (01 – 04): Vizuelni koraci od izlaska na teren i idejnog rešenja do sadnje i održavanja.
+
+CTA sekcija za direktno zakazivanje besplatnih konsultacija.
+
+E. O rasadniku (/o-nama) i Kontakt (/kontakt)
+O nama: Priča o rasadniku, načinu uzgoja sadnica i timu agronoma.
+
+Kontakt: Forma za zakazivanje konsultacija / izlazak na teren (Ime i prezime, telefon, mejl, mesto/opština, vrsta usluge, opis/poruka), kontakt podaci, radno vreme i mapa lokacije.
+
+F. Korpa i završetak porudžbine (CartDrawer + /porudzbina)
+Slide-over korpa (CartDrawer): Dostupna sa svake stranice, omogućava promenu količina, brisanje stavki i prikaz okvirnog zbira.
+
+Checkout (/porudzbina): Kupovina kao gost (bez obavezne registracije) uz unos podataka za dostavu (ime i prezime, telefon, mejl, adresa, grad/opština, napomena za kurira).
+
+Način plaćanja i dostave: Izbor između plaćanja Pouzećem i Uplatom na račun (predračun), uz jasnu napomenu da se cena dostave potvrđuje pre slanja (zbog gabarita i težine sadnica). Nakon potvrde, kupac dobija ekran sa brojem porudžbine i potvrdu na mejl.
+
+4. Admin panel (/admin) i Backend logika
+A. Funkcionalnosti Admin panela
+Zaštićen pristup (/admin/login): Prijava sa mejlom i lozinkom.
+
+Dashboard (/admin): Pregled novih porudžbina, nepročitanih upita za konsultacije i upozorenja za artikle kojima je lager nizak ili na nuli.
+
+Upravljanje katalogom (/admin/biljke i /admin/kategorije): CRUD operacije za kategorije, biljke, njihove varijacije (veličina, SKU, cena, stanje na lageru) i upload/upravljanje fotografijama.
+
+Upravljanje porudžbinama (/admin/porudzbine): Pregled svih porudžbina, stavki i podataka kupca, uz promenu statusa (Nova, Potvrđeno / U pripremi, Poslato, Završeno, Otkazano).
+
+Upiti za konsultacije (/admin/upiti): Lista poruka sa kontakt forme sa statusom obrade (Novo, Kontaktirano, Završeno).
+
+B. Poslovna pravila, baza i automatizacija
+Relaciona baza podataka: Uredno povezane tabele za kategorije, biljke, varijacije proizvoda, slike, porudžbine, stavke porudžbina, kontakt upite i admin korisnike.
+
+Pametno upravljanje lagerom:
+
+Prikaz Još samo X na stanju kada je lager između 1 i 4.
+
+Automatsko označavanje Rasprodato kada je stanje 0.
+
+Bezbedno umanjenje količine na lageru (bez odlaska u minus) prilikom kreiranja ili potvrde porudžbine, uz vraćanje stanja ako se porudžbina otkaže.
+
+Mejl obaveštenja i validacija: Stroga validacija svih unosa na backend-u i automatsko slanje mejla rasadniku (i potvrde kupcu) pri svakoj novoj porudžbini ili zakazanim konsultacijama.

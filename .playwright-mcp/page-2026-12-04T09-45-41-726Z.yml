@@ -1,0 +1,391 @@
+- generic [ref=f3e3]:
+  - link "Preskoči na sadržaj" [ref=f3e4] [cursor=pointer]:
+    - /url: "#main-content"
+  - banner [ref=f3e5]:
+    - generic [ref=f3e7]:
+      - link "Zeleni Horizont Rasadnik & pejzaž" [ref=f3e8] [cursor=pointer]:
+        - /url: /
+        - generic [ref=f3e13]:
+          - generic [ref=f3e14]: Zeleni Horizont
+          - generic [ref=f3e15]: Rasadnik & pejzaž
+      - navigation "Glavna navigacija" [ref=f3e16]:
+        - link "Početna" [ref=f3e17] [cursor=pointer]:
+          - /url: /
+        - link "Katalog" [ref=f3e18] [cursor=pointer]:
+          - /url: /katalog
+        - link "Usluge" [ref=f3e20] [cursor=pointer]:
+          - /url: /usluge
+        - link "O nama" [ref=f3e21] [cursor=pointer]:
+          - /url: /o-nama
+        - link "Kontakt" [ref=f3e22] [cursor=pointer]:
+          - /url: /kontakt
+      - generic [ref=f3e23]:
+        - link "Zakaži konsultacije" [ref=f3e24] [cursor=pointer]:
+          - /url: /kontakt
+        - 'button "Otvori korpu, stavki: 0" [ref=f3e25] [cursor=pointer]'
+  - main [ref=f3e30]:
+    - generic [ref=f3e31]:
+      - img "Sadnice u rasadniku" [ref=f3e32]
+      - generic [ref=f3e39]:
+        - paragraph [ref=f3e40]: Katalog
+        - heading "Sadnice za voćnjak, vinograd i baštu" [level=1] [ref=f3e41]
+        - paragraph [ref=f3e42]: Pregledajte kompletan izbor voćnih sadnica, loznih kalemova i ruža. Pretražujte po nazivu, kategoriji i dostupnosti, i lako pronađite sadnicu koja odgovara vašem prostoru.
+        - generic [ref=f3e43]:
+          - generic [ref=f3e44]: "106"
+          - text: rezultata u ponudi
+    - generic [ref=f3e46]:
+      - complementary [ref=f3e47]:
+        - generic [ref=f3e48]:
+          - generic [ref=f3e49]:
+            - heading "Suži izbor" [level=2] [ref=f3e50]
+            - paragraph [ref=f3e51]: "Aktivno filtera: 1"
+          - button "Resetuj" [ref=f3e52] [cursor=pointer]
+        - generic [ref=f3e53]:
+          - generic [ref=f3e54]:
+            - generic [ref=f3e55]: Pretraga
+            - textbox "Pretraga" [ref=f3e56]:
+              - /placeholder: Srpski ili latinski naziv
+          - generic [ref=f3e57]:
+            - generic [ref=f3e58]: Kategorija
+            - combobox "Kategorija" [ref=f3e59] [cursor=pointer]:
+              - 'option "Sve u grupi: Voćne sadnice" [selected]'
+              - option "Jabuka"
+              - option "Šljiva"
+              - option "Lešnik"
+              - option "Višnja"
+              - option "Dunja"
+              - option "Trešnja"
+              - option "Kruška"
+              - option "Orah"
+              - option "Breskva"
+              - option "Kajsija"
+              - option "Mušmula"
+              - option "Nektarina"
+              - option "Badem"
+              - option "Stubasta jabuka"
+          - generic [ref=f3e60]:
+            - generic [ref=f3e61]: Svetlost
+            - combobox "Svetlost" [ref=f3e62] [cursor=pointer]:
+              - option "Sve" [selected]
+              - option "Sunce"
+              - option "Polusenka"
+              - option "Hlad"
+          - generic [ref=f3e63]:
+            - paragraph [ref=f3e64]: Raspon cene (RSD)
+            - generic [ref=f3e65]:
+              - generic [ref=f3e66]:
+                - generic [ref=f3e67]: Cena od
+                - spinbutton "Cena od" [ref=f3e68]
+              - generic [ref=f3e69]:
+                - generic [ref=f3e70]: Cena do
+                - spinbutton "Cena do" [ref=f3e71]
+            - paragraph [ref=f3e72]: Unesite iznos u dinarima (RSD).
+          - generic [ref=f3e73] [cursor=pointer]:
+            - checkbox "Samo na stanju" [ref=f3e74]
+            - text: Samo na stanju
+      - generic [ref=f3e75]:
+        - generic [ref=f3e76]:
+          - generic [ref=f3e77]:
+            - paragraph [ref=f3e78]: "Pronađeno rezultata: 106"
+            - generic [ref=f3e79]:
+              - generic [ref=f3e80]: Sortiranje
+              - combobox "Sortiranje" [ref=f3e81] [cursor=pointer]:
+                - option "Najnovije" [selected]
+                - option "Cena rastuće"
+                - option "Cena opadajuće"
+                - option "Po nazivu"
+          - generic [ref=f3e82]:
+            - paragraph [ref=f3e83]: Brzi filteri
+            - generic [ref=f3e84]:
+              - button "Sve grupe" [ref=f3e85] [cursor=pointer]
+              - button "Voćne sadnice" [ref=f3e86] [cursor=pointer]
+              - button "Sadnice ruža" [ref=f3e87] [cursor=pointer]
+              - button "Lozni kalem" [ref=f3e88] [cursor=pointer]
+              - button "Bobičasto i tropsko voće" [ref=f3e89] [cursor=pointer]
+            - generic [ref=f3e90]:
+              - button "Sva svetlost" [ref=f3e91] [cursor=pointer]
+              - button "Sunce" [ref=f3e92] [cursor=pointer]
+              - button "Polusenka" [ref=f3e93] [cursor=pointer]
+              - button "Hlad" [ref=f3e94] [cursor=pointer]
+              - button "Na stanju" [ref=f3e95] [cursor=pointer]
+          - generic [ref=f3e410]:
+            - generic [ref=f3e411]:
+              - generic [ref=f3e412]: Voćne sadnice
+              - 'button "Ukloni filter: Voćne sadnice" [ref=f3e413] [cursor=pointer]':
+                - generic [aria-hidden] [ref=f3e414]: ×
+            - button "Ukloni sve" [ref=f3e415] [cursor=pointer]
+        - generic [ref=f3e416]:
+          - article [ref=f3e418]:
+            - 'link "Pogledaj detalje: Stubasta jabuka Vesna" [ref=f3e419] [cursor=pointer]':
+              - /url: /katalog/stubasta-jabuka-vesna
+              - img "Stubasta jabuka Vesna" [ref=f3e420]
+              - generic [ref=f3e422]: Stubasta jabuka
+              - generic [ref=f3e424]:
+                - generic [ref=f3e425]:
+                  - paragraph [ref=f3e426]: Cena od
+                  - paragraph [ref=f3e427]: 300 RSD
+                - generic [ref=f3e428]: Na stanju
+            - generic [ref=f3e429]:
+              - heading [level=3] [ref=f3e430]:
+                - link "Stubasta jabuka Vesna" [ref=f3e431] [cursor=pointer]:
+                  - /url: /katalog/stubasta-jabuka-vesna
+              - paragraph [ref=f3e432]: Malus domestica
+              - generic [ref=f3e433]: Sunce
+              - link "Pogledaj detalje" [ref=f3e436] [cursor=pointer]:
+                - /url: /katalog/stubasta-jabuka-vesna
+                - generic [aria-hidden] [ref=f3e438]: →
+          - article [ref=f3e440]:
+            - 'link "Pogledaj detalje: Stubasta jabuka Smaragd" [ref=f3e441] [cursor=pointer]':
+              - /url: /katalog/stubasta-jabuka-smaragd
+              - img "Stubasta jabuka Smaragd" [ref=f3e442]
+              - generic [ref=f3e444]: Stubasta jabuka
+              - generic [ref=f3e446]:
+                - generic [ref=f3e447]:
+                  - paragraph [ref=f3e448]: Cena od
+                  - paragraph [ref=f3e449]: 300 RSD
+                - generic [ref=f3e450]: Na stanju
+            - generic [ref=f3e451]:
+              - heading [level=3] [ref=f3e452]:
+                - link "Stubasta jabuka Smaragd" [ref=f3e453] [cursor=pointer]:
+                  - /url: /katalog/stubasta-jabuka-smaragd
+              - paragraph [ref=f3e454]: Malus domestica
+              - generic [ref=f3e455]: Sunce
+              - link "Pogledaj detalje" [ref=f3e458] [cursor=pointer]:
+                - /url: /katalog/stubasta-jabuka-smaragd
+                - generic [aria-hidden] [ref=f3e460]: →
+          - article [ref=f3e462]:
+            - 'link "Pogledaj detalje: Stubasta jabuka Rumeno vreteno" [ref=f3e463] [cursor=pointer]':
+              - /url: /katalog/stubasta-jabuka-rumeno-vreteno
+              - img "Stubasta jabuka Rumeno vreteno" [ref=f3e464]
+              - generic [ref=f3e466]: Stubasta jabuka
+              - generic [ref=f3e468]:
+                - generic [ref=f3e469]:
+                  - paragraph [ref=f3e470]: Cena od
+                  - paragraph [ref=f3e471]: 300 RSD
+                - generic [ref=f3e472]: Na stanju
+            - generic [ref=f3e473]:
+              - heading [level=3] [ref=f3e474]:
+                - link "Stubasta jabuka Rumeno vreteno" [ref=f3e475] [cursor=pointer]:
+                  - /url: /katalog/stubasta-jabuka-rumeno-vreteno
+              - paragraph [ref=f3e476]: Malus domestica
+              - generic [ref=f3e477]: Sunce
+              - link "Pogledaj detalje" [ref=f3e480] [cursor=pointer]:
+                - /url: /katalog/stubasta-jabuka-rumeno-vreteno
+                - generic [aria-hidden] [ref=f3e482]: →
+          - article [ref=f3e484]:
+            - 'link "Pogledaj detalje: Stubasta jabuka Kraljica čardaša" [ref=f3e485] [cursor=pointer]':
+              - /url: /katalog/stubasta-jabuka-kraljica-cardasa
+              - img "Stubasta jabuka Kraljica čardaša" [ref=f3e486]
+              - generic [ref=f3e488]: Stubasta jabuka
+              - generic [ref=f3e490]:
+                - generic [ref=f3e491]:
+                  - paragraph [ref=f3e492]: Cena od
+                  - paragraph [ref=f3e493]: 300 RSD
+                - generic [ref=f3e494]: Na stanju
+            - generic [ref=f3e495]:
+              - heading [level=3] [ref=f3e496]:
+                - link "Stubasta jabuka Kraljica čardaša" [ref=f3e497] [cursor=pointer]:
+                  - /url: /katalog/stubasta-jabuka-kraljica-cardasa
+              - paragraph [ref=f3e498]: Malus domestica
+              - generic [ref=f3e499]: Sunce
+              - link "Pogledaj detalje" [ref=f3e502] [cursor=pointer]:
+                - /url: /katalog/stubasta-jabuka-kraljica-cardasa
+                - generic [aria-hidden] [ref=f3e504]: →
+          - article [ref=f3e506]:
+            - 'link "Pogledaj detalje: Stubasta jabuka Đerdan" [ref=f3e507] [cursor=pointer]':
+              - /url: /katalog/stubasta-jabuka-djerdan
+              - img "Stubasta jabuka Đerdan" [ref=f3e508]
+              - generic [ref=f3e510]: Stubasta jabuka
+              - generic [ref=f3e512]:
+                - generic [ref=f3e513]:
+                  - paragraph [ref=f3e514]: Cena od
+                  - paragraph [ref=f3e515]: 300 RSD
+                - generic [ref=f3e516]: Na stanju
+            - generic [ref=f3e517]:
+              - heading [level=3] [ref=f3e518]:
+                - link "Stubasta jabuka Đerdan" [ref=f3e519] [cursor=pointer]:
+                  - /url: /katalog/stubasta-jabuka-djerdan
+              - paragraph [ref=f3e520]: Malus domestica
+              - generic [ref=f3e521]: Sunce
+              - link "Pogledaj detalje" [ref=f3e524] [cursor=pointer]:
+                - /url: /katalog/stubasta-jabuka-djerdan
+                - generic [aria-hidden] [ref=f3e526]: →
+          - article [ref=f3e528]:
+            - 'link "Pogledaj detalje: Mušmula Rojal (Royal)" [ref=f3e529] [cursor=pointer]':
+              - /url: /katalog/musmula-rojal-royal
+              - img "Mušmula Rojal (Royal)" [ref=f3e530]
+              - generic [ref=f3e532]: Mušmula
+              - generic [ref=f3e534]:
+                - generic [ref=f3e535]:
+                  - paragraph [ref=f3e536]: Cena od
+                  - paragraph [ref=f3e537]: 250 RSD
+                - generic [ref=f3e538]: Na stanju
+            - generic [ref=f3e539]:
+              - heading [level=3] [ref=f3e540]:
+                - link "Mušmula Rojal (Royal)" [ref=f3e541] [cursor=pointer]:
+                  - /url: /katalog/musmula-rojal-royal
+              - paragraph [ref=f3e542]: Mespilus germanica
+              - generic [ref=f3e543]: Sunce
+              - link "Pogledaj detalje" [ref=f3e546] [cursor=pointer]:
+                - /url: /katalog/musmula-rojal-royal
+                - generic [aria-hidden] [ref=f3e548]: →
+          - article [ref=f3e550]:
+            - 'link "Pogledaj detalje: Mušmula Domaća" [ref=f3e551] [cursor=pointer]':
+              - /url: /katalog/musmula-domaca
+              - img "Mušmula Domaća" [ref=f3e552]
+              - generic [ref=f3e554]: Mušmula
+              - generic [ref=f3e556]:
+                - generic [ref=f3e557]:
+                  - paragraph [ref=f3e558]: Cena od
+                  - paragraph [ref=f3e559]: 250 RSD
+                - generic [ref=f3e560]: Na stanju
+            - generic [ref=f3e561]:
+              - heading [level=3] [ref=f3e562]:
+                - link "Mušmula Domaća" [ref=f3e563] [cursor=pointer]:
+                  - /url: /katalog/musmula-domaca
+              - paragraph [ref=f3e564]: Mespilus germanica
+              - generic [ref=f3e565]: Sunce
+              - link "Pogledaj detalje" [ref=f3e568] [cursor=pointer]:
+                - /url: /katalog/musmula-domaca
+                - generic [aria-hidden] [ref=f3e570]: →
+          - article [ref=f3e572]:
+            - 'link "Pogledaj detalje: Badem Teksas (Texas)" [ref=f3e573] [cursor=pointer]':
+              - /url: /katalog/badem-teksas-texas
+              - img "Badem Teksas (Texas)" [ref=f3e574]
+              - generic [ref=f3e576]: Badem
+              - generic [ref=f3e578]:
+                - generic [ref=f3e579]:
+                  - paragraph [ref=f3e580]: Cena od
+                  - paragraph [ref=f3e581]: 250 RSD
+                - generic [ref=f3e582]: Na stanju
+            - generic [ref=f3e583]:
+              - heading [level=3] [ref=f3e584]:
+                - link "Badem Teksas (Texas)" [ref=f3e585] [cursor=pointer]:
+                  - /url: /katalog/badem-teksas-texas
+              - paragraph [ref=f3e586]: Prunus dulcis
+              - generic [ref=f3e587]: Sunce
+              - link "Pogledaj detalje" [ref=f3e590] [cursor=pointer]:
+                - /url: /katalog/badem-teksas-texas
+                - generic [aria-hidden] [ref=f3e592]: →
+          - article [ref=f3e594]:
+            - 'link "Pogledaj detalje: Badem Markoni" [ref=f3e595] [cursor=pointer]':
+              - /url: /katalog/badem-markoni
+              - img "Badem Markoni" [ref=f3e596]
+              - generic [ref=f3e598]: Badem
+              - generic [ref=f3e600]:
+                - generic [ref=f3e601]:
+                  - paragraph [ref=f3e602]: Cena od
+                  - paragraph [ref=f3e603]: 250 RSD
+                - generic [ref=f3e604]: Na stanju
+            - generic [ref=f3e605]:
+              - heading [level=3] [ref=f3e606]:
+                - link "Badem Markoni" [ref=f3e607] [cursor=pointer]:
+                  - /url: /katalog/badem-markoni
+              - paragraph [ref=f3e608]: Prunus dulcis
+              - generic [ref=f3e609]: Sunce
+              - link "Pogledaj detalje" [ref=f3e612] [cursor=pointer]:
+                - /url: /katalog/badem-markoni
+                - generic [aria-hidden] [ref=f3e614]: →
+          - article [ref=f3e616]:
+            - 'link "Pogledaj detalje: Nektarina Štark Red Gold (Stark Red Gold)" [ref=f3e617] [cursor=pointer]':
+              - /url: /katalog/nektarina-stark-red-gold-stark-red-gold
+              - img "Nektarina Štark Red Gold (Stark Red Gold)" [ref=f3e618]
+              - generic [ref=f3e620]: Nektarina
+              - generic [ref=f3e622]:
+                - generic [ref=f3e623]:
+                  - paragraph [ref=f3e624]: Cena od
+                  - paragraph [ref=f3e625]: 250 RSD
+                - generic [ref=f3e626]: Na stanju
+            - generic [ref=f3e627]:
+              - heading [level=3] [ref=f3e628]:
+                - link "Nektarina Štark Red Gold (Stark Red Gold)" [ref=f3e629] [cursor=pointer]:
+                  - /url: /katalog/nektarina-stark-red-gold-stark-red-gold
+              - paragraph [ref=f3e630]: Prunus persica var. nucipersica
+              - generic [ref=f3e631]: Sunce
+              - link "Pogledaj detalje" [ref=f3e634] [cursor=pointer]:
+                - /url: /katalog/nektarina-stark-red-gold-stark-red-gold
+                - generic [aria-hidden] [ref=f3e636]: →
+          - article [ref=f3e638]:
+            - 'link "Pogledaj detalje: Nektarina Nekated 4 (Nectared 4)" [ref=f3e639] [cursor=pointer]':
+              - /url: /katalog/nektarina-nekated-4-nectared-4
+              - img "Nektarina Nekated 4 (Nectared 4)" [ref=f3e640]
+              - generic [ref=f3e642]: Nektarina
+              - generic [ref=f3e644]:
+                - generic [ref=f3e645]:
+                  - paragraph [ref=f3e646]: Cena od
+                  - paragraph [ref=f3e647]: 250 RSD
+                - generic [ref=f3e648]: Na stanju
+            - generic [ref=f3e649]:
+              - heading [level=3] [ref=f3e650]:
+                - link "Nektarina Nekated 4 (Nectared 4)" [ref=f3e651] [cursor=pointer]:
+                  - /url: /katalog/nektarina-nekated-4-nectared-4
+              - paragraph [ref=f3e652]: Prunus persica var. nucipersica
+              - generic [ref=f3e653]: Sunce
+              - link "Pogledaj detalje" [ref=f3e656] [cursor=pointer]:
+                - /url: /katalog/nektarina-nekated-4-nectared-4
+                - generic [aria-hidden] [ref=f3e658]: →
+          - article [ref=f3e660]:
+            - 'link "Pogledaj detalje: Nektarina Independens (Independance)" [ref=f3e661] [cursor=pointer]':
+              - /url: /katalog/nektarina-independens-independance
+              - img "Nektarina Independens (Independance)" [ref=f3e662]
+              - generic [ref=f3e664]: Nektarina
+              - generic [ref=f3e666]:
+                - generic [ref=f3e667]:
+                  - paragraph [ref=f3e668]: Cena od
+                  - paragraph [ref=f3e669]: 250 RSD
+                - generic [ref=f3e670]: Na stanju
+            - generic [ref=f3e671]:
+              - heading [level=3] [ref=f3e672]:
+                - link "Nektarina Independens (Independance)" [ref=f3e673] [cursor=pointer]:
+                  - /url: /katalog/nektarina-independens-independance
+              - paragraph [ref=f3e674]: Prunus persica var. nucipersica
+              - generic [ref=f3e675]: Sunce
+              - link "Pogledaj detalje" [ref=f3e678] [cursor=pointer]:
+                - /url: /katalog/nektarina-independens-independance
+                - generic [aria-hidden] [ref=f3e680]: →
+        - generic [ref=f3e681]:
+          - button "Prethodna" [disabled] [ref=f3e682]
+          - generic [ref=f3e683]: Strana 1 / 9
+          - button "Sledeća" [ref=f3e684] [cursor=pointer]
+  - contentinfo [ref=f3e103]:
+    - generic [ref=f3e105]:
+      - generic [ref=f3e106]:
+        - generic [ref=f3e107]:
+          - link [ref=f3e108] [cursor=pointer]:
+            - /url: /
+            - generic [ref=f3e113]:
+              - paragraph [ref=f3e114]: Zeleni Horizont
+              - paragraph [ref=f3e115]: Rasadnik & pejzažna arhitektura
+          - paragraph [ref=f3e116]: Sadnice, planiranje i uređenje zelenih površina - sa pažnjom prema prostoru, sezoni i biljci koja u njemu treba da napreduje.
+          - generic [ref=f3e117]:
+            - link "Istraži katalog" [ref=f3e118] [cursor=pointer]:
+              - /url: /katalog
+            - link "Pošalji upit" [ref=f3e119] [cursor=pointer]:
+              - /url: /kontakt
+        - generic [ref=f3e120]:
+          - paragraph [ref=f3e121]: Navigacija
+          - navigation "Footer navigacija" [ref=f3e122]:
+            - link "Katalog biljaka" [ref=f3e123] [cursor=pointer]:
+              - /url: /katalog
+            - link "Usluge" [ref=f3e124] [cursor=pointer]:
+              - /url: /usluge
+            - link "O nama" [ref=f3e125] [cursor=pointer]:
+              - /url: /o-nama
+            - link "Kontakt" [ref=f3e126] [cursor=pointer]:
+              - /url: /kontakt
+        - generic [ref=f3e127]:
+          - paragraph [ref=f3e128]: Korisno
+          - navigation "Korisni linkovi" [ref=f3e129]:
+            - link "Korpa i porudžbina" [ref=f3e130] [cursor=pointer]:
+              - /url: /porudzbina
+            - link "Politika privatnosti" [ref=f3e131] [cursor=pointer]:
+              - /url: /politika-privatnosti
+            - link "Uslovi korišćenja" [ref=f3e132] [cursor=pointer]:
+              - /url: /uslovi-koriscenja
+        - generic [ref=f3e133]:
+          - paragraph [ref=f3e134]: Kontakt
+          - paragraph [ref=f3e136]: Kontakt podaci se trenutno potvrđuju. Za sva pitanja, pošaljite nam upit i odgovorićemo vam u najkraćem roku.
+      - generic [ref=f3e137]:
+        - paragraph [ref=f3e138]: © 2026 Zeleni Horizont. Sva prava zadržana.
+        - generic [ref=f3e139]: Rasadnik & pejzažna arhitektura
+  - button "Nazad na vrh" [ref=f3e685] [cursor=pointer]

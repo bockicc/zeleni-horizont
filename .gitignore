@@ -1,0 +1,52 @@
+# Dependencies
+node_modules/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Build outputs
+dist/
+build/
+coverage/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# TypeScript
+*.tsbuildinfo
+
+# SQLite local dev databases
+server/data/*.sqlite
+server/data/*.sqlite3
+server/data/*.db
+*.sqlite
+*.sqlite3
+*.db
+
+# Uploads (keep folder structure)
+server/uploads/*
+!server/uploads/.gitkeep
+
+# Generated
+client/public/sitemap.xml
+
+# Local admin notes / secrets
+Za admin panel.txt
+Za admin*.txt
+
+# Keep data dir
+!server/data/.gitkeep
+.neon
